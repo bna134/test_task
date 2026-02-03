@@ -1,0 +1,44 @@
+{
+  "name": "testtask",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run build && node dist/app.js",
+    "build": "swc src -d dist --source-maps --copy-files"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express-session": "^1.18.2",
+    "@types/node": "^25.2.0",
+    "@types/pg": "^8.16.0",
+    "@types/redis-parser": "^3.0.3",
+    "dotenv": "^17.2.3",
+    "prisma": "^7.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.3.0",
+    "@prisma/client": "^7.3.0",
+    "@swc/cli": "^0.7.10",
+    "@swc/core": "^1.15.11",
+    "@types/express": "^5.0.6",
+    "axios": "^1.13.4",
+    "axios-retry": "^4.5.0",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.2",
+    "connect-redis": "^9.0.0",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "inversify": "^7.11.0",
+    "inversify-express-utils": "^6.5.0",
+    "pg": "^8.18.0",
+    "redis": "^5.10.0",
+    "redis-parser": "^3.0.0",
+    "reflect-metadata": "^0.2.2"
+  }
+}
